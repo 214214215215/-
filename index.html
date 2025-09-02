@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Roster Cheat</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            background: #181f25;
+            font-family: 'Poppins', Arial, sans-serif;
+            color: #fff;
+        }
+        .header {
+            width: 100%;
+            padding: 30px 0 0 0;
+            position: absolute;
+            z-index: 2;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            margin-left: 40px;
+        }
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: #2b3240;
+            border-radius: 50%;
+            margin-right: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: bold;
+            color: #00aaff;
+        }
+        .logo-text {
+            font-size: 2rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .logo-sub {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #aaa;
+            margin-left: 4px;
+        }
+        .nav {
+            margin-right: 40px;
+        }
+        .nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 18px;
+            letter-spacing: 1px;
+            transition: color 0.2s;
+        }
+        .nav a:hover {
+            color: #00aaff;
+        }
+        .login-btn {
+            background: #0050ff;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            padding: 10px 28px;
+            font-weight: bold;
+            margin-left: 18px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .login-btn:hover {
+            background: #003399;
+        }
+        .hero {
+            width: 100%;
+            min-height: 480px;
+            background: linear-gradient(rgba(24,31,37,0.7), rgba(24,31,37,0.9)), url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding-top: 120px;
+            text-align: center;
+        }
+        .hero-title {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .hero-title .blue {
+            color: #1877ff;
+        }
+        .hero-desc {
+            font-size: 1.2rem;
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            margin: 40px 0 0 0;
+        }
+        .feature-card {
+            background: #232e38;
+            border-radius: 16px;
+            padding: 32px 28px 24px 28px;
+            width: 350px;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .feature-icon {
+            font-size: 2.2rem;
+            margin-bottom: 18px;
+        }
+        .feature-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .feature-desc {
+            color: #bfc9d1;
+            font-size: 1rem;
+            text-align: center;
+        }
+        .feature-link {
+            margin-top: 10px;
+            color: #00aaff;
+            text-decoration: underline;
+            font-size: 0.95rem;
+            cursor: pointer;
+        }
+        @media (max-width: 1100px) {
+            .features {
+                flex-direction: column;
+                align-items: center;
+            }
+            .feature-card {
+                width: 90vw;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <div class="logo-icon">R</div>
+            <span class="logo-text">Roster</span>
+            <span class="logo-sub">&nbsp;Cheat</span>
+        </div>
+        <div class="nav">
+            <a href="index.html">HOME</a>
+            <a href="products.html">PRODUCTS</a>
+            <a href="#">SOON!</a>
+            <a href="#">SOON!</a>
+            <button class="login-btn">LOGIN</button>
+        </div>
+    </div>
+    <div class="hero">
+        <div class="hero-title">
+            No more being oppressed.<br>
+            Be the <span class="blue">ROSTER</span>
+        </div>
+        <div class="hero-desc">
+            The right way to be rich and  make money!
+        </div>
+    </div>
+    <div class="features">
+        <div class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <div class="feature-title">Intuitive System</div>
+            <div class="feature-desc">
+                We've made using our so ftware incredibly easy, extremely simple and fast, even for beginners. Our loader takes care of all the details, allowing you to log in and start playing.
+            </div>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">💸</div>
+            <div class="feature-title">Become Our Reseller</div>
+            <div class="feature-desc">
+                Be a reseller, earn your money. Take care of your customers through your reseller panel.
+                " NOT AVAILABLE" <br>
+                <span style="color:#fff;font-weight:bold;">24/7 Discord support.</span>
+                <div class="feature-link">Read more</div>
+            </div>
+        </div>
+    </div>
+    <canvas id="bg-lines"></canvas>
+<script>
+const canvas = document.getElementById('bg-lines');
+const ctx = canvas.getContext('2d');
+let width = window.innerWidth;
+let height = window.innerHeight;
+canvas.width = width;
+canvas.height = height;
+canvas.style.position = "fixed";
+canvas.style.top = "0";
+canvas.style.left = "0";
+canvas.style.zIndex = "0";
+canvas.style.pointerEvents = "none";
+
+let points = [];
+const POINTS_COUNT = 40;
+const LINE_DIST = 180;
+const SPEED = 0.5;
+
+function randomPoint() {
+    return {
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: (Math.random() - 0.5) * SPEED,
+        vy: (Math.random() - 0.5) * SPEED
+    };
+}
+
+// Initialize points
+function initPoints() {
+    points = [];
+    for (let i = 0; i < POINTS_COUNT; i++) {
+        points.push(randomPoint());
+    }
+}
+initPoints();
+
+window.addEventListener('resize', () => {
+    width = window.innerWidth;
+    height = window.innerHeight;
+    canvas.width = width;
+    canvas.height = height;
+    initPoints();
+});
+
+// Mouse point
+let mouse = {x: width/2, y: height/2};
+window.addEventListener('mousemove', e => {
+    mouse.x = e.clientX;
+    mouse.y = e.clientY;
+});
+
+function draw() {
+    ctx.clearRect(0, 0, width, height);
+
+    // Move points
+    for (let p of points) {
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.x < 0 || p.x > width) p.vx *= -1;
+        if (p.y < 0 || p.y > height) p.vy *= -1;
+    }
+
+    // Draw lines between close points
+    for (let i = 0; i < points.length; i++) {
+        for (let j = i + 1; j < points.length; j++) {
+            let dx = points[i].x - points[j].x;
+            let dy = points[i].y - points[j].y;
+            let dist = Math.sqrt(dx*dx + dy*dy);
+            if (dist < LINE_DIST) {
+                ctx.strokeStyle = "rgba(0,170,255," + (1 - dist/LINE_DIST) + ")";
+                ctx.lineWidth = 1;
+                ctx.beginPath();
+                ctx.moveTo(points[i].x, points[i].y);
+                ctx.lineTo(points[j].x, points[j].y);
+                ctx.stroke();
+            }
+        }
+        // Draw line to mouse if close
+        let dx = points[i].x - mouse.x;
+        let dy = points[i].y - mouse.y;
+        let dist = Math.sqrt(dx*dx + dy*dy);
+        if (dist < LINE_DIST) {
+            ctx.strokeStyle = "rgba(0,170,255," + (1 - dist/LINE_DIST) + ")";
+            ctx.lineWidth = 1.2;
+            ctx.beginPath();
+            ctx.moveTo(points[i].x, points[i].y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.stroke();
+        }
+    }
+
+    // Draw points
+    for (let p of points) {
+        ctx.fillStyle = "#00aaff";
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 2, 0, Math.PI*2);
+        ctx.fill();
+    }
+
+    requestAnimationFrame(draw);
+}
+draw();
+</script>
+</body>
+</html>
